@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "br.com.xadrezmat.app-mergeDebugResources-53:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "C:\\XadrezMat\\app\\src\\main\\res\\values-v31\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endLines": "11",
+                        "endColumns": "12",
+                        "endOffsets": "520"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "501"
+                    }
+                }
+            ]
+        }
+    ]
+}

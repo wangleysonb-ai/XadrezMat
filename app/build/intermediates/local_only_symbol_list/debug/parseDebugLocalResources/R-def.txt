@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+drawable fundo_dashboard_xadrezmat
+drawable fundo_login_xadrezmat
+drawable fundo_matematica_xadrez
+drawable fundo_xadrez_interativo
+drawable fundo_xadrezmat
+drawable ic_launcher_background
+drawable logo_xadrezmat
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+style Theme.XadrezMat

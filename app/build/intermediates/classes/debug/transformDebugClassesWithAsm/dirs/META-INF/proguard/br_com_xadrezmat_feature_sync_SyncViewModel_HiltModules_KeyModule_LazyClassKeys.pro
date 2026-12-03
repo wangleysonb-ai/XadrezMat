@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class br.com.xadrezmat.feature.sync.SyncViewModel

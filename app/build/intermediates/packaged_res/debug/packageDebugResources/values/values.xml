@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.XadrezMat" parent="android:style/Theme.Material.Light.NoActionBar">
+
+        <item name="android:windowBackground">#145C8C</item>
+
+        <item name="android:statusBarColor">#145C8C</item>
+
+        <item name="android:navigationBarColor">#145C8C</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+</resources>
